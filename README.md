@@ -1,0 +1,1 @@
+This is a Python script I made in Claude.ai that extracts games from the mTropolis game engine, including Muppet Treasure Island, FairyTale: A True Story Activity Center and of course SPQR to name a few. It may not produce perfect results, so feel free to revise to program for improvement.
